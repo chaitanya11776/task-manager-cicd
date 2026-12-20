@@ -225,6 +225,6 @@ function App() {
       </div>
     </div>
   );
-}const test = ;
+}
 
 export default App;
