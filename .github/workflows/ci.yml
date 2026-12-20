@@ -45,3 +45,17 @@ jobs:
           path: dist/
           retention-days: 7
           if-no-files-found: error
+
+  docker-build:
+    needs: build
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Build Docker Image
+        run: docker build -t task-manager:v1 .
+
+      - name: Verify Docker Image
+        run: docker images
