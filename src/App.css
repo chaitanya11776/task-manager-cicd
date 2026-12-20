@@ -1,0 +1,181 @@
+.container {
+  max-width: 750px;
+  margin: 60px auto;
+  padding: 30px;
+  background: white;
+  border-radius: 14px;
+  box-shadow: 0 4px 20px #00000015;
+}
+
+h1 {
+  margin-bottom: 8px;
+  color: #1e293b;
+}
+
+p {
+  color: #64748b;
+}
+
+/* Statistics */
+
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 15px;
+  margin: 25px 0;
+}
+
+.stat-card {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.stat-card h2 {
+  color: #2563eb;
+  margin: 5px 0;
+}
+
+.stat-card p {
+  margin: 8px 0;
+}
+
+/* Task Input */
+
+.task-input {
+  display: flex;
+  gap: 10px;
+  margin: 25px 0;
+  flex-wrap: wrap;
+}
+
+.task-input input {
+  flex: 1;
+  min-width: 150px;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+}
+
+.task-input input:focus {
+  outline: 2px solid #2563eb;
+}
+
+/* Buttons */
+
+button {
+  min-height: 44px;
+  padding: 10px 16px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.cancel-btn {
+  background: #475569;
+}
+
+/* Filters */
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.filters .active {
+  background: #2563eb;
+  color: white;
+}
+
+/* Task List */
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  margin-bottom: 10px;
+  background: #f1f5f9;
+  border-radius: 8px;
+}
+
+.task span {
+  flex: 1;
+  margin: 0 12px;
+  overflow-wrap: anywhere;
+}
+
+.task input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.task-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.edit-btn {
+  background: #2563eb;
+}
+
+.delete-btn {
+  background: #dc2626;
+}
+
+.delete-btn:hover {
+  background: #b91c1c;
+}
+
+.completed {
+  text-decoration: line-through;
+  color: #64748b;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 25px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 600px) {
+  .container {
+    margin: 20px auto;
+    padding: 15px;
+  }
+
+  .statistics {
+    gap: 8px;
+  }
+
+  .stat-card {
+    padding: 10px;
+  }
+
+  .task {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .task-actions {
+    margin-left: auto;
+  }
+}
